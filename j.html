@@ -1,0 +1,67 @@
+## ✅ Respostas do Desafio de Código
+
+Os espaços em branco devem ser preenchidos da seguinte maneira:
+
+| Campo | Resposta |
+| --- | --- |
+| 1. Reset universal | `padding` |
+| 2. justify-content | `space-between` |
+| 3. min-height | `100vh` |
+| 4. flex | `1` |
+| 5. width | `100%` |
+
+## Código CSS completo
+
+css
+
+```css
+/* 1. Reset universal */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. Estilização do Cabeçalho */
+.cabecalho {
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #7E3E1C;
+}
+
+/* 3. Estrutura para fixar o rodapé */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f5f2f2;
+}
+
+main {
+    flex: 1;
+}
+
+/* 4. Ajuste das Imagens */
+.cartao-imagem {
+    width: 100%;
+}
+
+/* 5. Estilização dos cartões */
+.cartao {
+    width: 260px;
+    height: 200px;
+}
+```
+
+## 🎯 Explicação rápida
+
+- padding: 0: remove os espaçamentos internos padrão.
+- space-between: coloca o logo e o link nas extremidades do cabeçalho.
+- 100vh: faz o body ocupar pelo menos 100% da altura da tela.
+- flex: 1: faz o elemento `main` ocupar o espaço disponível.
+- width: 100%: faz a imagem ocupar toda a largura do cartão.
+
+Dica: Não esqueça de adicionar também `color: #fff;` ao `h1` e ao `.cabecalho-link`, além de aplicar `background-color: #7E3E1C;` ao `footer`.
+
+ss
